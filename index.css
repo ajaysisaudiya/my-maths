@@ -162,8 +162,8 @@ div span:not(:only-child):not(:first-child) {
  p{width:auto; height:auto;color:#4B5563;font-size:16px;} <!-- #4B5563, pehle green tha-->
  #topic a{}
  a {#2563EB}
-a:hover {#1D4ED8}
-a:visited {#2563EB} <!-- ya #4F46E5 -->
+ a:hover {#1D4ED8}
+ a:visited {#2563EB} <!-- ya #4F46E5 -->
 
  #questions,.conjunctions,#importantWords,#topic{font-size:13px;}
 
