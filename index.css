@@ -110,7 +110,7 @@ div span:not(:only-child):not(:first-child) {
 }
 */
  
- .header {
+.header {
   width: 100%;
   max-width: 1300px;
   margin: auto;
@@ -137,7 +137,7 @@ div span:not(:only-child):not(:first-child) {
 }  
 .container .leftsidebar, .rightsidebar{width:100%; flex:1;}   
 .container .content{
-    flex:3; display:flex;
+    flex:3; display:flex;    
     /*background:#f8f9fa;*/
 } 
 .container .content  #gerund, #infinitive, #participles{  
@@ -147,7 +147,7 @@ div span:not(:only-child):not(:first-child) {
 } 
 .container .content #gerund ul,#infinitive ul,#participles ul, section ul,article p {
    margin-left:0; padding:5px;list-style-type:none;
- }
+}
 .container .rightsidebar {background:#e5f5c8;} 
 .container .rightsidebar #questions a{color:rgb(32, 2, 2);font-size:13px;font-weight:bold;} 
 .container .leftsidebar .conjunctions{color:blue; background:rgb(218, 216, 216);}
@@ -212,8 +212,7 @@ div span:not(:only-child):not(:first-child) {
     transform: translateX(-100%);
   }
 }
-
-  .square {
+.square {
     width: auto;
     height: 3%;
     background-color: #4f46e5;   
@@ -227,7 +226,7 @@ div span:not(:only-child):not(:first-child) {
     font-size: 14px;
     margin: 5px; padding:8px;
     text-align:center;
-  }
+}
 .square a{color:white; text-decoration: none; }
 
 
